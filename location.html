@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Location — Shahid Latef Caryana Store</title>
+<meta name="description" content="Find Shahid Latef Caryana Store in Faisalabad. Map, address and directions." />
+
+<!-- EDIT: the map and address below. Shared styles are in styles.css. -->
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <span style="display:inline-flex;align-items:center;gap:9px"><span class="dot"></span> Open daily · 8:00 AM – 11:00 PM</span>
+    <a href="tel:+923457001553">📞 +92 345 7001553</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">Shahid Latef <span class="ur">شاہد لطیف</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="location.html" class="active">Location</a>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-head">
+  <div class="wrap reveal in">
+    <div class="kicker">Find us</div>
+    <h1>Drop by the shop</h1>
+    <p>We're right in the neighbourhood — easy to reach on foot, by bike or by car.</p>
+  </div>
+</header>
+
+<!-- MAP -->
+<section>
+  <div class="wrap">
+    <div class="map-card reveal">
+      <!-- EDIT: replace the q= value with your exact address or coordinates. -->
+      <iframe
+        title="Shahid Latef Caryana Store location"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Faisalabad,+Punjab,+Pakistan&output=embed">
+      </iframe>
+      <div class="map-foot">
+        <div class="map-addr">
+          <!-- EDIT: your real address -->
+          <strong>Shahid Latef Caryana Store</strong>
+          Street address, Mohalla / Block, Faisalabad, Punjab, Pakistan
+        </div>
+        <!-- EDIT: this link opens directions to your store -->
+        <a class="btn btn-primary" href="https://www.google.com/maps/place/Shahid+Latif+Karyana+Store/@31.5220486,72.9814505,216m/data=!3m1!1e3!4m14!1m7!3m6!1s0x392247262c57ef37:0x3a62ddcef999fbeb!2sSidhwan!8m2!3d31.5235415!4d72.9849898!16s%2Fg%2F1ptzx9vzm!3m5!1s0x39224795b35c4139:0x50ba725a838988c!8m2!3d31.5220871!4d72.9816723!16s%2Fg%2F11fq_zcv38?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Open in Maps
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div style="max-width:300px">
+        <div class="brand">Shahid Latef Caryana Store
+          <span class="ur">شاہد لطیف کریانہ سٹور</span>
+        </div>
+        <p style="margin-top:14px;font-size:.94rem">Daily essentials for the neighbourhood, served with honesty since day one.</p>
+      </div>
+      <div class="col">
+        <h4>Visit</h4>
+        <p>Faisalabad, Punjab<br>Pakistan</p>
+        <a href="location.html">Get directions →</a>
+      </div>
+      <div class="col">
+        <h4>Contact</h4>
+        <a href="tel:+923457001553">+92 345 7001553</a>
+        <a href="contact.html">Contact page →</a>
+      </div>
+      <div class="col">
+        <h4>Hours</h4>
+        <p>Mon – Sat: 5 AM – 11 PM<br>Sunday: 5 AM – 11 PM</p>
+      </div>
+    </div>
+    <div class="copyright">
+      © <span id="year"></span> Shahid Latef Caryana Store. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  (function(){
+    var els = document.querySelectorAll('.reveal:not(.in)');
+    if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.12});
+    els.forEach(function(e){ io.observe(e); });
+  })();
+</script>
+</body>
+</html>
